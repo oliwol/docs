@@ -54,7 +54,7 @@ Eine Domain benötigt **keine** Marke. Ohne Marke gelten Erscheinungsbild und Sc
 Marken verwalten Sie in der Navigation Ihrer Organisation unter **Marken**.
 
 Beim Anlegen ist nur der **Name** ein Pflichtfeld. Alle weiteren Werte können Sie leer lassen und später ergänzen; leere Felder erben von der jeweiligen Publikation.
-Die Anzahl der Marken ist nicht begrenzt.
+Im Modul sind drei Marken enthalten. Weitere Marken können Sie dazubuchen, die Preise stehen unter [Preise](/preise).
 
 ---
 
