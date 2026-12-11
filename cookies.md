@@ -26,6 +26,7 @@ Die Product Identifier lauten wie folgt:
 | Wortwabe | `wrtwb` |
 | Kreuzworträtsel | `xwrt` |
 | Kinonym | `knnym` |
+| Wortknoten | `wrtkntn` |
 
 Als Bereich kommen `user`, `pref`, `storage` und `wrapup` vor.
 Einige Einträge weichen vom Muster ab: `[product identifier]-token`, `[product identifier]-rank-shown`, `[product identifier]-record-shown` und `[product identifier]-visits-shown` tragen keinen Bereich, `login-handover` und `share-handover` auch keinen Product Identifier.
